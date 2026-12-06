@@ -170,10 +170,31 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Estado.cpp" />
+    <ClCompile Include="GestorPuntuaciones.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Pantalla.cpp" />
+    <ClCompile Include="PantallaAlias.cpp" />
+    <ClCompile Include="PantallaJuegoAutomatico.cpp" />
+    <ClCompile Include="PantallaJuegoManual.cpp" />
+    <ClCompile Include="PantallaMenu.cpp" />
+    <ClCompile Include="PantallaObjetivo.cpp" />
+    <ClCompile Include="PantallaPuntuaciones.cpp" />
+    <ClCompile Include="SolucionadorA.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Estado.h" />
+    <ClInclude Include="Estructuras.h" />
+    <ClInclude Include="GestorPuntuaciones.h" />
+    <ClInclude Include="Pantalla.h" />
+    <ClInclude Include="PantallaAlias.h" />
+    <ClInclude Include="PantallaJuegoAutomatico.h" />
+    <ClInclude Include="PantallaJuegoManual.h" />
+    <ClInclude Include="PantallaMenu.h" />
+    <ClInclude Include="PantallaObjetivo.h" />
+    <ClInclude Include="PantallaPuntuaciones.h" />
     <ClInclude Include="resource.h" />
+    <ClInclude Include="SolucionadorA.h" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Eight-Puzzle.rc" />
