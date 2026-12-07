@@ -1,0 +1,40 @@
+
+***/// GUIA DE USUARIO - 8 PUZZLE  ///***
+
+
+----Requisitos de sistema----
+Memoria RAM minima: 120 MB
+Espacio libre:	10 MB
+
+
+
+----INSTALACION----
+
+Descargar los archivos incluidos en el repositorio de github e incluir allegro 5 *(En caso de no tenerlo)
+Incluirlos en una misma carpeta 
+
+
+----INICIAR APLICACION----
+
+Ejecutar el programa. 
+Esperar a la ventana que se abra. 
+Empezar a jugar.
+
+
+----COMO JUGAR----
+
+1.- Seleccionar con clic la pieza que se desea mover al espacio libre.
+2.- Ordenar las piezas en orden.
+3.- Generar la menor cantidad de movimientos para generar mayor puntuacion.
+
+//Objetivo: Ordenar las piezas con la mayor puntuacion posible y/o menor tiempo posible
+	(Opcional) Modificar la meta.
+
+
+
+
+----Errores----
+
+Si el programa no inicia: verificar que los todos los archivos fueron descargados adecuadamente
+Si el orden seleccionado no funciona, probar con otra combinacion.
+
